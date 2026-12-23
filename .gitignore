@@ -1,3 +1,6 @@
+# Compiled files and intermediate steps
+*.exe
+
 # Vim
 *.swp
 
