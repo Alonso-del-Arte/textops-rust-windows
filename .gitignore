@@ -1,4 +1,5 @@
 # Compiled files and intermediate steps
+build/
 *.exe
 
 # Vim
